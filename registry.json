@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "circle-reveal-section",
+  "homepage": "https://spyui.online/blocks/circle-reveal-section",
+  "items": [
+    {
+      "name": "circle-reveal-section",
+      "type": "registry:block",
+      "title": "Circle Reveal Section",
+      "description": "A scroll-linked circular mask that reveals caller-provided content.",
+      "dependencies": [
+        "motion@15.0.4",
+        "clsx@2.1.1",
+        "tailwind-merge@3.7.3"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/circle-reveal-section.tsx",
+          "type": "registry:component",
+          "target": "@components/circle-reveal-section.tsx"
+        }
+      ]
+    }
+  ]
+}
